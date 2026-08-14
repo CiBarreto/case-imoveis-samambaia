@@ -5,6 +5,9 @@
 > pontuação ponderado e mantém uma planilha comparativa viva, tudo via
 > conversa em linguagem natural com uma usuária não-técnica.
 
+📄 **Quer só instalar e usar?** Pule direto para o
+[guia passo a passo (COMO_USAR.md)](./COMO_USAR.md).
+
 ---
 
 ## Contexto
